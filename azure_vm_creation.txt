@@ -1,0 +1,17 @@
+First create azure resource group
+
+az group create --name MyResourceGroup --location eastus
+
+az vm create `
+  --resource-group learning-cli `
+  --name test-cli-vm `
+  --image Ubuntu2204 `
+  --vnet-name test-cli-vnet `
+  --subnet example-subnet `
+  --admin-username azureuser `
+  --generate-ssh-keys `
+  --size Standard_B1s `
+  --location eastus `
+  --output json `
+  --verbose
+
